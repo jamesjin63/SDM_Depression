@@ -1,0 +1,10 @@
+/results/
+/data/charls/
+__pycache__/
+*.pyc
+*.pkl
+*.parquet
+*.dta
+.env*
+.venv/
+.DS_Store
